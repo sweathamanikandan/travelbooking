@@ -1,0 +1,26 @@
+/* Ensure full height */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* Flex layout */
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+/* Main content grows to push footer down */
+main {
+    flex: 1;
+}
+
+/* Footer styling */
+footer {
+    background-color: #222;
+    color: #9e0a0a;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
